@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TON-PROFIL/">
+  <a href="https://www.linkedin.com/in/massambagueye/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:TON-EMAIL">
+  <a href="mailto:m.massamba.gueye@gmail.com">
     <img src="https://img.shields.io/badge/Contact-344054?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
